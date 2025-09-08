@@ -1,0 +1,179 @@
+{
+  "tips": [
+    {
+      "id": 1,
+      "title": "Start Your Day with Warm Water",
+      "category": "Morning Routine",
+      "description": "Drink a glass of warm water with lemon first thing in the morning to kickstart your digestion and detoxify your body. This simple practice helps balance all three doshas and prepares your body for the day ahead.",
+      "benefits": [
+        "Improves digestion",
+        "Boosts metabolism",
+        "Detoxifies the body",
+        "Balances doshas",
+        "Increases energy"
+      ],
+      "howTo": [
+        "Boil water and let it cool to a warm temperature",
+        "Add a few drops of fresh lemon juice",
+        "Drink slowly while sitting comfortably",
+        "Wait 30 minutes before eating breakfast"
+      ],
+      "timing": "First thing in the morning, before any food or other drinks",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 2,
+      "title": "Practice Oil Pulling",
+      "category": "Oral Health",
+      "description": "Oil pulling is an ancient Ayurvedic practice that involves swishing oil in your mouth to remove toxins and improve oral health. It's particularly beneficial for Kapha dosha.",
+      "benefits": [
+        "Removes toxins from mouth",
+        "Improves oral hygiene",
+               "Whitens teeth naturally",
+        "Reduces bad breath",
+        "Supports gum health"
+      ],
+      "howTo": [
+        "Take 1 tablespoon of sesame or coconut oil",
+        "Swish gently in your mouth for 15-20 minutes",
+        "Spit out the oil (don't swallow)",
+        "Rinse mouth with warm water",
+        "Brush teeth normally"
+      ],
+      "timing": "First thing in the morning, before eating or drinking",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 3,
+      "title": "Abhyanga - Self Massage",
+      "category": "Self Care",
+      "description": "Daily self-massage with warm oil is one of the most important Ayurvedic practices. It nourishes the skin, calms the nervous system, and balances all doshas.",
+      "benefits": [
+        "Nourishes and moisturizes skin",
+        "Calms nervous system",
+        "Improves circulation",
+        "Reduces stress and anxiety",
+        "Promotes better sleep"
+      ],
+      "howTo": [
+        "Warm 2-3 tablespoons of sesame oil",
+        "Start with your head and work downward",
+        "Use long strokes on limbs, circular motions on joints",
+        "Massage for 10-15 minutes",
+        "Let oil absorb for 10-15 minutes before showering"
+      ],
+      "timing": "Morning before shower, or evening before bed",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 4,
+      "title": "Practice Nadi Shodhana (Alternate Nostril Breathing)",
+      "category": "Breathing Exercise",
+      "description": "This powerful breathing technique balances the left and right hemispheres of the brain, calms the mind, and balances all three doshas.",
+      "benefits": [
+        "Balances nervous system",
+        "Reduces stress and anxiety",
+        "Improves focus and concentration",
+        "Balances doshas",
+        "Promotes emotional stability"
+      ],
+      "howTo": [
+        "Sit comfortably with spine straight",
+        "Close right nostril with thumb, inhale through left",
+        "Close left nostril with ring finger, exhale through right",
+        "Inhale through right, close right, exhale through left",
+        "Continue for 5-10 minutes"
+      ],
+      "timing": "Morning meditation or anytime you feel stressed",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 5,
+      "title": "Eat According to Your Dosha",
+      "category": "Nutrition",
+      "description": "Choose foods that balance your dominant dosha. Vata benefits from warm, moist foods; Pitta from cooling foods; and Kapha from light, warm, spicy foods.",
+      "benefits": [
+        "Balances your constitution",
+        "Improves digestion",
+        "Increases energy",
+        "Reduces cravings",
+        "Promotes overall health"
+      ],
+      "howTo": [
+        "Determine your dominant dosha",
+        "Choose foods that pacify your dosha",
+        "Eat at regular times",
+        "Focus on fresh, whole foods",
+        "Avoid foods that aggravate your dosha"
+      ],
+      "timing": "All meals throughout the day",
+      "difficulty": "Medium"
+    },
+    {
+      "id": 6,
+      "title": "Practice Gratitude Before Bed",
+      "category": "Evening Routine",
+      "description": "End your day with gratitude practice to promote positive emotions, better sleep, and overall well-being according to Ayurvedic principles.",
+      "benefits": [
+        "Improves sleep quality",
+        "Reduces stress and anxiety",
+        "Promotes positive emotions",
+        "Enhances overall well-being",
+        "Balances mental state"
+      ],
+      "howTo": [
+        "Find a quiet, comfortable space",
+        "Close your eyes and take deep breaths",
+        "Think of 3 things you're grateful for today",
+        "Feel the gratitude in your heart",
+        "End with a positive affirmation"
+      ],
+      "timing": "Just before bedtime, 10-15 minutes",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 7,
+      "title": "Drink Herbal Tea for Your Dosha",
+      "category": "Beverages",
+      "description": "Sip on dosha-specific herbal teas throughout the day to maintain balance and support your unique constitution.",
+      "benefits": [
+        "Supports dosha balance",
+        "Aids digestion",
+        "Provides antioxidants",
+        "Promotes relaxation",
+        "Hydrates the body"
+      ],
+      "howTo": [
+        "Choose herbs for your dosha (ginger for Vata, mint for Pitta, ginger for Kapha)",
+        "Steep herbs in hot water for 5-10 minutes",
+        "Strain and enjoy warm",
+        "Drink 2-3 cups throughout the day",
+        "Avoid adding sugar or milk"
+      ],
+      "timing": "Between meals, 2-3 times daily",
+      "difficulty": "Easy"
+    },
+    {
+      "id": 8,
+      "title": "Practice Mindful Eating",
+      "category": "Eating Habits",
+      "description": "Eat with full awareness, chewing slowly and savoring each bite. This practice improves digestion and helps you connect with your body's needs.",
+      "benefits": [
+        "Improves digestion",
+        "Reduces overeating",
+        "Increases meal satisfaction",
+        "Promotes mindful awareness",
+        "Supports healthy weight"
+      ],
+      "howTo": [
+        "Eat in a calm, quiet environment",
+        "Chew each bite 20-30 times",
+        "Put down utensils between bites",
+        "Focus on taste, texture, and aroma",
+        "Stop when 80% full"
+      ],
+      "timing": "During all meals",
+      "difficulty": "Easy"
+    }
+  ]
+}

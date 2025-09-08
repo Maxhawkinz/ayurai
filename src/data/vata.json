@@ -1,0 +1,54 @@
+{
+  "dosha": "vata",
+  "description": "Vata is the energy of movement, composed of air and space elements. It governs all movement in the body and mind.",
+  "characteristics": ["creative", "energetic", "flexible", "quick-thinking", "anxious", "restless"],
+  "food": {
+    "recommended": [
+      "Warm, cooked foods",
+      "Root vegetables (sweet potatoes, carrots)",
+      "Grains (rice, quinoa, oats)",
+      "Nuts and seeds (almonds, sesame)",
+      "Warm spices (ginger, cinnamon, cardamom)",
+      "Ghee and healthy oils",
+      "Sweet, sour, and salty tastes"
+    ],
+    "avoid": [
+      "Raw vegetables",
+      "Cold foods and drinks",
+      "Dry, rough foods",
+      "Excessive caffeine",
+      "Bitter and astringent tastes",
+      "Carbonated drinks"
+    ]
+  },
+  "exercise": {
+    "activities": [
+      "Gentle yoga",
+      "Walking in nature",
+      "Swimming",
+      "Tai chi",
+      "Dancing",
+      "Meditation"
+    ],
+    "bestTime": "Morning (6-10 AM) or early evening (6-8 PM)",
+    "intensity": "Moderate, calming movements"
+  },
+  "lifestyle": {
+    "dailyRoutine": [
+      "Wake up before 6 AM",
+      "Oil massage (abhyanga) with warm sesame oil",
+      "Gentle morning routine",
+      "Regular meal times",
+      "Early bedtime (before 10 PM)",
+      "Warm baths or showers"
+    ],
+    "selfCare": [
+      "Daily meditation (10-20 minutes)",
+      "Warm oil massage",
+      "Stay warm and cozy",
+      "Avoid overstimulation",
+      "Regular sleep schedule",
+      "Gentle breathing exercises"
+    ]
+  }
+}

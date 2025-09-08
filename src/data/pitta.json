@@ -1,0 +1,54 @@
+{
+  "dosha": "pitta",
+  "description": "Pitta is the energy of transformation, composed of fire and water elements. It governs digestion, metabolism, and intelligence.",
+  "characteristics": ["intelligent", "focused", "determined", "intense", "perfectionist", "irritable"],
+  "food": {
+    "recommended": [
+      "Cooling foods",
+      "Sweet fruits (mangoes, melons, grapes)",
+      "Leafy greens",
+      "Coconut and coconut water",
+      "Mint and cilantro",
+      "Sweet, bitter, and astringent tastes",
+      "Cool drinks and smoothies"
+    ],
+    "avoid": [
+      "Spicy, hot foods",
+      "Sour foods (citrus, vinegar)",
+      "Alcohol and caffeine",
+      "Red meat",
+      "Fried foods",
+      "Excessive salt"
+    ]
+  },
+  "exercise": {
+    "activities": [
+      "Swimming",
+      "Moderate yoga",
+      "Cycling",
+      "Hiking in nature",
+      "Water sports",
+      "Cooling breath work"
+    ],
+    "bestTime": "Early morning (6-8 AM) or late evening (6-8 PM)",
+    "intensity": "Moderate, avoid overheating"
+  },
+  "lifestyle": {
+    "dailyRoutine": [
+      "Wake up before 6 AM",
+      "Cool shower or bath",
+      "Avoid midday sun",
+      "Regular meal times",
+      "Cool environment",
+      "Relaxing evening routine"
+    ],
+    "selfCare": [
+      "Cooling meditation",
+      "Moon gazing",
+      "Stay cool and hydrated",
+      "Avoid conflicts",
+      "Regular breaks from work",
+      "Cooling breath exercises"
+    ]
+  }
+}

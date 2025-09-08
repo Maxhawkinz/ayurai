@@ -1,0 +1,54 @@
+{
+  "dosha": "kapha",
+  "description": "Kapha is the energy of structure and lubrication, composed of earth and water elements. It provides stability and strength.",
+  "characteristics": ["calm", "stable", "loving", "patient", "sluggish", "attached"],
+  "food": {
+    "recommended": [
+      "Light, warm foods",
+      "Bitter vegetables (kale, spinach, broccoli)",
+      "Spicy foods",
+      "Light grains (quinoa, millet)",
+      "Warming spices (ginger, black pepper, cayenne)",
+      "Honey",
+      "Pungent, bitter, and astringent tastes"
+    ],
+    "avoid": [
+      "Heavy, oily foods",
+      "Dairy products",
+      "Sweet foods",
+      "Cold foods and drinks",
+      "Excessive salt",
+      "Processed foods"
+    ]
+  },
+  "exercise": {
+    "activities": [
+      "Vigorous yoga",
+      "Running or jogging",
+      "Weight training",
+      "Dancing",
+      "Hiking",
+      "Active sports"
+    ],
+    "bestTime": "Early morning (6-10 AM)",
+    "intensity": "Vigorous, energizing movements"
+  },
+  "lifestyle": {
+    "dailyRoutine": [
+      "Wake up before 6 AM",
+      "Vigorous morning routine",
+      "Dry brushing",
+      "Regular meal times",
+      "Active lifestyle",
+      "Variety in daily activities"
+    ],
+    "selfCare": [
+      "Energizing meditation",
+      "Regular exercise",
+      "Stay active and motivated",
+      "Try new experiences",
+      "Avoid oversleeping",
+      "Stimulating activities"
+    ]
+  }
+}
